@@ -137,13 +137,7 @@ Located in the `Images/` folder, these plots help analyze the performance of:
 
 ## 👨‍💻 Author
 
-* **Uditya Narayan Tiwari** – [GitHub](https://github.com/udityamerit)
-
-## 🤝 Collaborators
-
-* **Kirti Pratihar** - [GitHub](https://github.com/KirtiPratihar)
 * **Rutuja Kumbhar** - [GitHub](https://github.com/RutujaKumbhar17)
-* **Pranjal** - [GitHub](https://github.com/PranjalMerit)
 
 ---
 
@@ -152,19 +146,6 @@ Located in the `Images/` folder, these plots help analyze the performance of:
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for more details.
 
 ---
-
-## 📧 Connect with Me
-
-**Uditya Narayan Tiwari**
-
-🌐 [My Portfolio](https://udityanarayantiwari.netlify.app/)
-
-💼 [My LinkedIn](https://www.linkedin.com/in/uditya-narayan-tiwari-562332289/)
-
-👨‍💻 [My GitHub](https://github.com/udityamerit)
-
-📧 [Email Id](uditmerit@gmail.com)
-
 
 
 If you have any questions or suggestions, feel free to reach out via GitHub or email.
